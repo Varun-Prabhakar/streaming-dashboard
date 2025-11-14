@@ -84,4 +84,9 @@ See AI_Report.md for full explanation.
 
 ## 📸 Screenshots
 
-![Alt text](<Screenshot (49).png>)
+<img width="1920" height="1080" alt="Screenshot (100)" src="https://github.com/user-attachments/assets/8db05504-391d-416f-92a9-c70bc2e068b9" />
+<img width="1920" height="1080" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/4ab0c1b8-af17-4a7b-9cc1-753216ae6f20" />
+<img width="1920" height="1080" alt="Screenshot (102)" src="https://github.com/user-attachments/assets/e4fa2765-b0f1-4771-be26-05587059cb5d" />
+
+
+
