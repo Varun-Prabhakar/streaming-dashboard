@@ -45,8 +45,8 @@ Used for:
 
 ## 📎 Final Links
 
-- **GitHub Repository:** (to be added)
-- **Vercel Live URL:** (to be added)
+- **GitHub Repository:**(https://github.com/Varun-Prabhakar/streaming-dashboard.git)
+- **Vercel Live URL:** https://streaming-dashboard-one.vercel.app/
 
 ---
 
