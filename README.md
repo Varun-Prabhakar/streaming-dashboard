@@ -71,8 +71,8 @@ http://localhost:3000
 
 This project is deployed on **Vercel**.
 
-**Live URL:** (add after deployment)  
-**GitHub Repo:** (add after pushing code)
+**Live URL:**(https://streaming-dashboard-one.vercel.app/) 
+**GitHub Repo:**(https://github.com/Varun-Prabhakar/streaming-dashboard.git)
 
 ---
 
